@@ -1,0 +1,20 @@
+/* App genel stilleri */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #3b82f6; /* mavi */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #2563eb; /* koyu mavi hover */
+}
